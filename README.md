@@ -1,111 +1,232 @@
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--   METIXPRO // CYBER PROFILE — github.com/Metixpro              -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,35:3a0ca3,65:b5179e,100:00f5d4&height=190&section=header&text=MEHDI%20TOOSSI&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=METIXPRO%20%2F%2F%20AUTONOMOUS%20SYSTEMS%20ARCHITECT&descSize=17&descAlignY=58&animation=fadeIn" width="100%"/>
-
-<a href="https://github.com/Metixpro">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=900&color=00F5D4&center=true&vCenter=true&width=640&lines=%24+whoami+%E2%86%92+autonomous+AI+agent+builder;Telegram+Bots+%E2%80%A2+REST+APIs+%E2%80%A2+Automation;Go+%2F+PHP+%2F+Python+%2F+JavaScript;Systems+that+run+themselves%2C+24%2F7" alt="Typing SVG" />
-</a>
+<img src="assets/banner.png" alt="METIXPRO — Mahdi Toossi" width="100%">
 
 <br>
-<img src="https://img.shields.io/github/followers/Metixpro?label=FOLLOWERS&style=for-the-badge&color=3a0ca3" alt="Followers" />
-<img src="https://komarev.com/ghpvc/?username=Metixpro&label=PROFILE%20VIEWS&color=7209b7&style=for-the-badge" alt="Profile views" />
+
+<img src="assets/intro.gif" alt="Metixpro intro" width="100%">
+
+<br><br>
+
+<a href="https://t.me/SpectorDev">
+  <img src="https://img.shields.io/badge/SpectorDev-000000?style=for-the-badge&logo=telegram&logoColor=white" alt="SpectorDev">
+</a>
+<a href="https://t.me/Cianyd">
+  <img src="https://img.shields.io/badge/Telegram-000000?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
+</a>
+<a href="https://instagram.com/mhdi._.ts">
+  <img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+</a>
+<a href="https://github.com/Metixpro?tab=repositories">
+  <img src="https://img.shields.io/badge/Repositories-000000?style=for-the-badge&logo=github&logoColor=white" alt="Repositories">
+</a>
 
 </div>
 
----
+<br>
 
 ```console
-┌──(metixpro㉿cyberlab)-[~]
-└─$ neofetch --operator
+➜  ~ whoami
+Mahdi Toossi (Metixpro) — autonomous systems architect & full-stack builder, SpectorDev Team.
+   Front to back, shell to Telegram: I design agents and self-healing services
+   that run around the clock — AI automation, MTProto streaming, and resilient infrastructure.
 
-  ███╗   ███╗███████╗████████╗██╗██╗  ██╗██████╗ ██████╗  ██████╗
-  ████╗ ████║██╔════╝╚══██╔══╝██║╚██╗██╔╝██╔══██╗██╔══██╗██╔═══██╗
-  ██╔████╔██║█████╗     ██║   ██║ ╚███╔╝ ██████╔╝██████╔╝██║   ██║
-  ██║╚██╔╝██║██╔══╝     ██║   ██║ ██╔██╗ ██╔═══╝ ██╔══██╗██║   ██║
-  ██║ ╚═╝ ██║███████╗   ██║   ██║██╔╝ ██╗██║     ██║  ██║╚██████╔╝
-  ╚═╝     ╚═╝╚══════╝   ╚═╝   ╚═╝╚═╝  ╚═╝╚═╝     ╚═╝  ╚═╝ ╚═════╝
-
-  OS .......... Debian GNU/Linux (servers, always on)
-  ROLE ........ Autonomous Systems Architect / Full-Stack Builder
-  TEAM ........ Spector
-  FOCUS ....... Autonomous agents & self-running systems
-  STACK ....... Go · PHP · Python · JavaScript · Vue
-  BASE ......... MariaDB · PostgreSQL · Redis
-  STATUS ...... [ ● ONLINE ] building in the dark 🌑
+➜  ~ cat philosophy.txt
+"If it can be automated, it should be. If it can't — build an agent that learns how."
 ```
 
----
+<br>
 
-## `> ./about.sh`
-
-Developer by day, dreamer by night — except the agents I build work **both shifts**.
-I design and ship **autonomous AI agents**, Telegram ecosystems, and full-stack platforms
-that run themselves: sandboxed tool execution, multi-provider LLM failover, self-healing
-pipelines and catalogs that sync, enrich and guard themselves around the clock.
-
-- 🤖 **Macron** — autonomous AI agent written in **Go**: Telegram bot + REST API + CLI, Bubblewrap sandboxing, deep research, multimodal tools, Free/VIP tiers via Telegram Stars
-- 🎬 **Movra** — a full movie & series platform (catalog of ~38k titles) with its own admin panel, Redis/APCu/file cache drivers, Telegram bot and a 30-minute self-guardian
-- 🛠️ Everything self-hosted on my own Debian servers — LAMP, FPM pools, Tor-routed syncs, the works
-- 👥 Member of **Team Spector**
-
----
-
-## `> ls ./arsenal`
+## `01` — Stack
 
 <div align="center">
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+**Languages & Frameworks**
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<img src="assets/stack-langs.svg" alt="languages" width="814">
+
+<br>
+
+**Infrastructure, Data & Bots**
+
+<img src="assets/stack-infra.svg" alt="infrastructure" width="814">
+
+<br><br>
+
+**Ecosystem & Tooling**
+
+<img src="assets/stack-tools.svg" alt="tools" width="814">
 
 </div>
 
----
+<br>
 
-## `> ./stats --live`
+## `02` — What I work on
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+
+### 🤖 AI Agents
+Autonomous Go agents with persistent memory, sandboxed tool execution, MCP workflows and multi-provider LLM failover.
+
+</td>
+<td width="33%" align="center" valign="top">
+
+### ⚡ Streaming & Bots
+Zero-copy MTProto gateways, 2-tier RAM/Disk LRU caches, edge relays, and high-scale Telegram bot ecosystems.
+
+</td>
+<td width="33%" align="center" valign="top">
+
+### 🖥 Infrastructure
+Hardened Debian servers, Caddy/Nginx TLS edge proxies, SQL/Redis performance, CI automation and 24/7 self-healing services.
+
+</td>
+</tr>
+</table>
+
+<br>
+
+## `03` — Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 Macron-Agent
+
+**Personal autonomous AI agent in Go.** Desktop app, terminal UI, persistent memory, sandboxed tool use, MCP servers and Telegram integration across Linux, Windows & macOS.
+
+`Go` · `AI Agents` · `MCP` · `Telegram`
+
+<a href="https://github.com/Metixpro/Macron-Agent">
+  <img src="https://img.shields.io/badge/Open_repository-000000?style=for-the-badge&logo=github&logoColor=white" alt="Macron-Agent repository">
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🛰 Space-Stream
+
+**Zero-copy Telegram MTProto streaming gateway.** Automated ingestion REST API (`/api/v1`), 2-tier L1 RAM + L2 Disk LRU cache, Iran edge relay fleet, and TrueColor TUI installer.
+
+`Go` · `MTProto` · `Streaming` · `Edge Relay`
+
+<a href="https://github.com/Metixpro/Space-Stream">
+  <img src="https://img.shields.io/badge/Open_repository-000000?style=for-the-badge&logo=github&logoColor=white" alt="Space-Stream repository">
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎵 Spector Music Bot
+
+**Telegram group voice & video chat music player.** Powered by Kurigram, PyTgCalls, MongoDB & yt-dlp with inline controls, multi-source search, sudo panel and TUI installer.
+
+`Python` · `Telegram` · `PyTgCalls` · `MongoDB`
+
+<a href="https://github.com/Metixpro/Telegram-Bot-Spector-Music">
+  <img src="https://img.shields.io/badge/Open_repository-000000?style=for-the-badge&logo=github&logoColor=white" alt="Spector Music Bot repository">
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🎬 WazeMovie
+
+**Modern movie and TV series streaming application.** Multi-quality playback and subtitle support built for smooth catalog delivery and player compatibility.
+
+`Full-Stack` · `Streaming` · `Subtitles`
+
+<a href="https://github.com/Metixpro/WazeMovie">
+  <img src="https://img.shields.io/badge/Open_repository-000000?style=for-the-badge&logo=github&logoColor=white" alt="WazeMovie repository">
+</a>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+## `04` — Numbers
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Metixpro&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4&icon_color=b5179e" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Metixpro&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5d4" alt="Top languages" />
+<img src="assets/stats.svg" alt="GitHub stats" width="860">
 
-<img src="https://streak-stats.demolab.com?user=Metixpro&theme=tokyonight&hide_border=true&background=0d1117&ring=00f5d4&fire=b5179e&currStreakLabel=00f5d4" alt="GitHub streak" />
+<br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Metixpro&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00f5d4&line=b5179e&point=ffffff" width="100%" alt="Activity graph" />
+<img src="https://streak-stats.demolab.com/?user=Metixpro&hide_border=true&background=0d1117&stroke=2a2a33&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=9a9aa8&dates=5a5a66&currStreakNum=ffffff&sideNums=ffffff&border_radius=12" alt="streak">
+
+<br><br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Metixpro/Metixpro/output/snake.svg">
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/Metixpro/Metixpro/output/snake-light.svg">
+</picture>
 
 </div>
 
----
+<br>
 
-## `> cat ./transmission.log`
+## `05` — Reach me
 
 <div align="center">
 
-[![Telegram](https://img.shields.io/badge/Telegram-@Cianyd-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Cianyd)
-[![Instagram](https://img.shields.io/badge/Instagram-@mhdi._.ts-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/mhdi._.ts)
-[![Email](https://img.shields.io/badge/Email-devhajmeti@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:devhajmeti@gmail.com)
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+
+### 🧩 SpectorDev
+
+Channel, releases & community support
+
+<a href="https://t.me/SpectorDev">
+  <img src="https://img.shields.io/badge/Join-000000?style=for-the-badge&logo=telegram&logoColor=white" alt="SpectorDev Channel">
+</a>
+<a href="https://t.me/SpectorDevGp">
+  <img src="https://img.shields.io/badge/Group-000000?style=for-the-badge&logo=telegram&logoColor=white" alt="SpectorDev Group">
+</a>
+
+</td>
+<td width="50%" align="center" valign="top">
+
+### 📡 Direct Contact
+
+Telegram & email
+
+<a href="https://t.me/Cianyd">
+  <img src="https://img.shields.io/badge/Telegram-000000?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
+</a>
+<a href="mailto:devhajmeti@gmail.com">
+  <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+</a>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<a href="https://t.me/Cianyd">
+  <img src="https://img.shields.io/badge/Telegram-000000?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
+</a>
+<a href="https://instagram.com/mhdi._.ts">
+  <img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+</a>
+<a href="https://github.com/Metixpro">
+  <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</a>
+
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=Metixpro&style=for-the-badge&color=000000&label=PROFILE+VIEWS" alt="views">
+
+<br><br>
+
+<sub><i>Metixpro · built in the terminal, automated to run 24/7.</i></sub>
 
 </div>
-
-```console
-└─$ echo "END OF TRANSMISSION"
-> If it can be automated, it should be. If it can't — build an agent that learns how.
-```
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5d4,35:b5179e,65:3a0ca3,100:0d0221&height=110&section=footer" width="100%"/>
