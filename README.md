@@ -11,9 +11,6 @@
 <a href="https://t.me/SpectorDev">
   <img src="https://img.shields.io/badge/SpectorDev-000000?style=for-the-badge&logo=telegram&logoColor=white" alt="SpectorDev">
 </a>
-<a href="https://t.me/Cianyd">
-  <img src="https://img.shields.io/badge/Telegram-000000?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
-</a>
 <a href="https://instagram.com/mhdi._.ts">
   <img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
 </a>
@@ -196,11 +193,8 @@ Channel, releases & community support
 
 ### 📡 Direct Contact
 
-Telegram & email
+Email
 
-<a href="https://t.me/Cianyd">
-  <img src="https://img.shields.io/badge/Telegram-000000?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
-</a>
 <a href="mailto:devhajmeti@gmail.com">
   <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
 </a>
@@ -211,9 +205,6 @@ Telegram & email
 
 <br>
 
-<a href="https://t.me/Cianyd">
-  <img src="https://img.shields.io/badge/Telegram-000000?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
-</a>
 <a href="https://instagram.com/mhdi._.ts">
   <img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
 </a>
